@@ -13,14 +13,11 @@
 Passionate about software development, problem-solving, backend engineering and exploring emerging AI technologies.
 
 <p>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/siddhi-shetkar/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Siddhi-Shetkar">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="YOUR_LEETCODE_URL">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
 </p>
 
@@ -110,15 +107,6 @@ An AI-powered solution focused on recurring payment consent and detecting consen
 
 ---
 
-## 🏆 Achievements
-
-- 🥈 Runner-up – JPMorgan Chase Code for Good 2026, Hyderabad.
-- 🏅 12th Rank – HackWeek 2026 Web Development Track (450+ participants).
-- 💡 Solved 700+ DSA problems across coding platforms.
-- 🎯 GFG Institute Leaderboard Rank 23 among 5,000+ students.
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -143,6 +131,5 @@ Always excited to connect, collaborate and build something meaningful!
 
 <a href="https://www.linkedin.com/in/siddhi-shetkar/">LinkedIn</a> •
 <a href="https://github.com/Siddhi-Shetkar">GitHub</a> •
-<a href="YOUR_LEETCODE_URL">LeetCode</a>
 
 </div>
