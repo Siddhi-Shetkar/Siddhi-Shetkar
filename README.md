@@ -1,18 +1,83 @@
-<h1 align="center">Hi 👋, I'm Siddhi Shetkar</h1> 
-<h3 align="center">Third-year Information Technology undergraduate at Chaitanya Bharathi Institute of Technology (CBIT) with a strong interest in coding, actively building skills in programming, data structures, algorithms, and software development.</h3> 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=siddhi-shetkar&label=Profile%20views&color=0e75b6&style=flat" alt="siddhi-shetkar" /> </p> 
-<h3 align="left">Connect with me:</h3> <p align="left"> <a href="https://www.hackerrank.com/siddhi_sritha_s1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="siddhi_sritha_s1" height="30" width="40" /></a> <a href="https://linkedin.com/in/siddhi-shetkar" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="siddhi-shetkar" height="30" width="40" /></a> 
-</p> <h3>About:</h3> 
+# Hi, I'm Siddhi Shetkar 👋
 
-- 👀 I’m interested in Learning New Skills
+### Software Engineer in the making | Backend Development | AI & Problem Solving
 
-- 🌱 Currently exploring Cloud Computing and strengthening problem-solving skills
+I'm a third-year Information Technology undergraduate at **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad**.
 
-- 😄 Pronouns: she/her
+I enjoy building software, solving challenging problems, exploring AI technologies, and turning ideas into practical applications.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+- 🔭 Currently building and improving full-stack and AI-powered applications
+- 🌱 Exploring Generative AI, LLMs, Agentic AI and Cloud Computing
+- 💻 Practising Data Structures & Algorithms and Competitive Programming
+- 🎯 Interested in Software Engineering and Backend Development
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=siddhi-shetkar&show_icons=true&locale=en&layout=compact" alt="siddhi-shetkar" /></p> <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=siddhi-shetkar&show_icons=true&locale=en" alt="siddhi-shetkar" /></p> <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=siddhi-shetkar&" alt="siddhi-shetkar" /></p>
+---
+
+## 🚀 Featured Projects
+
+### CampusConnect
+A campus-focused platform that helps students discover peers for learning, projects, hackathons and activities.
+
+**Tech:** JavaScript, TypeScript, MongoDB, AI
+
+[Repository](YOUR_CAMPUSCONNECT_LINK)
+
+### DebitOrigin
+An AI-powered solution focused on tracking recurring payment consent and detecting consent drift.
+
+**Tech:** React, Node.js, PostgreSQL, Gemini AI
+
+[Repository](YOUR_DEBITORIGIN_LINK)
+
+### PrepForge
+An AI-powered interview preparation platform with real-time interview experiences.
+
+**Tech:** MERN Stack, WebRTC, Groq AI
+
+[Repository](YOUR_PREPFORGE_LINK)
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+C++ | Java | Python | C | JavaScript | TypeScript | SQL
+
+**Backend & Frameworks**
+Node.js | Express.js | FastAPI
+
+**Databases**
+MongoDB | PostgreSQL
+
+**Cloud & DevOps**
+AWS | Docker | Kubernetes | GitHub Actions
+
+**Core Concepts**
+Data Structures & Algorithms | OOP | DBMS | Operating Systems | Computer Networks
+
+---
+
+## 🏆 Achievements
+
+- 🥈 Runner-up – JPMorgan Chase Code for Good 2026, Hyderabad
+- 🏅 Ranked 12th out of 450+ participants in HackWeek 2026 Web Development Track
+- 💡 Solved 600+ DSA problems across LeetCode and GeeksforGeeks
+- 🎯 GFG Institute Leaderboard – Rank 26 among 5,000+ students
+
+---
+
+## 📊 Coding Profiles
+
+- [LeetCode](YOUR_LEETCODE_LINK)
+- [GeeksforGeeks](YOUR_GFG_LINK)
+- [Codeforces](YOUR_CODEFORCES_LINK)
+- [CodeChef](YOUR_CODECHEF_LINK)
+
+---
+
+## 🤝 Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/siddhi-shetkar/)
+- [GitHub](https://github.com/Siddhi-Shetkar)
+
+Always open to collaborating on interesting projects and learning from fellow developers!
