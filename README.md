@@ -1,83 +1,108 @@
-# Hi, I'm Siddhi Shetkar 👋
+ <div align="center">
 
-### Software Engineer in the making | Backend Development | AI & Problem Solving
+# Hi 👋, I'm Siddhi Shetkar
 
-I'm a third-year Information Technology undergraduate at **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad**.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=750&lines=Third+Year+IT+Undergraduate;Software+Developer+%7C+Problem+Solver;Exploring+Generative+AI+%26+LLMs;Building+Ideas+Into+Reality" alt="Typing SVG" />
 
-I enjoy building software, solving challenging problems, exploring AI technologies, and turning ideas into practical applications.
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Siddhi-Shetkar&label=Profile%20Views&color=58A6FF&style=flat" alt="Profile Views" />
+</p>
 
-- 🔭 Currently building and improving full-stack and AI-powered applications
-- 🌱 Exploring Generative AI, LLMs, Agentic AI and Cloud Computing
-- 💻 Practising Data Structures & Algorithms and Competitive Programming
-- 🎯 Interested in Software Engineering and Backend Development
+**Third-year Information Technology undergraduate at CBIT, Hyderabad.**
+
+Passionate about software development, problem-solving, backend engineering and exploring emerging AI technologies.
+
+<p>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Siddhi-Shetkar">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="YOUR_LEETCODE_URL">
+    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+</p>
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 💻 About Me
 
-### CampusConnect
-A campus-focused platform that helps students discover peers for learning, projects, hackathons and activities.
-
-**Tech:** JavaScript, TypeScript, MongoDB, AI
-
-[Repository](YOUR_CAMPUSCONNECT_LINK)
-
-### DebitOrigin
-An AI-powered solution focused on tracking recurring payment consent and detecting consent drift.
-
-**Tech:** React, Node.js, PostgreSQL, Gemini AI
-
-[Repository](YOUR_DEBITORIGIN_LINK)
-
-### PrepForge
-An AI-powered interview preparation platform with real-time interview experiences.
-
-**Tech:** MERN Stack, WebRTC, Groq AI
-
-[Repository](YOUR_PREPFORGE_LINK)
+- 🔭 Building full-stack and AI-powered applications.
+- 🌱 Currently exploring Generative AI, Agentic AI and LLMs.
+- 🧠 Solved 600+ DSA problems across LeetCode and GeeksforGeeks.
+- ☁️ Exploring Cloud Computing and Backend Development.
+- 🎯 Aspiring Software Engineer.
 
 ---
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 **Languages**
-C++ | Java | Python | C | JavaScript | TypeScript | SQL
 
-**Backend & Frameworks**
-Node.js | Express.js | FastAPI
+<img src="https://skillicons.dev/icons?i=cpp,java,python,c,js,ts,sql" />
 
-**Databases**
-MongoDB | PostgreSQL
+**Backend & Databases**
 
-**Cloud & DevOps**
-AWS | Docker | Kubernetes | GitHub Actions
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres" />
 
-**Core Concepts**
-Data Structures & Algorithms | OOP | DBMS | Operating Systems | Computer Networks
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,githubactions,vscode" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="YOUR_CAMPUSCONNECT_REPO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Siddhi-Shetkar&repo=CampusConnect&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
 
 ---
 
 ## 🏆 Achievements
 
-- 🥈 Runner-up – JPMorgan Chase Code for Good 2026, Hyderabad
-- 🏅 Ranked 12th out of 450+ participants in HackWeek 2026 Web Development Track
-- 💡 Solved 600+ DSA problems across LeetCode and GeeksforGeeks
-- 🎯 GFG Institute Leaderboard – Rank 26 among 5,000+ students
+- 🥈 Runner-up – JPMorgan Chase Code for Good 2026, Hyderabad.
+- 🏅 12th Rank – HackWeek 2026 Web Development Track (450+ participants).
+- 💡 Solved 600+ DSA problems across coding platforms.
+- 🎯 GFG Institute Leaderboard Rank 26 among 5,000+ students.
 
 ---
 
-## 📊 Coding Profiles
+## 📊 GitHub Statistics
 
-- [LeetCode](YOUR_LEETCODE_LINK)
-- [GeeksforGeeks](YOUR_GFG_LINK)
-- [Codeforces](YOUR_CODEFORCES_LINK)
-- [CodeChef](YOUR_CODECHEF_LINK)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Siddhi-Shetkar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddhi-Shetkar&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Siddhi-Shetkar&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-- [LinkedIn](https://www.linkedin.com/in/siddhi-shetkar/)
-- [GitHub](https://github.com/Siddhi-Shetkar)
+<div align="center">
 
-Always open to collaborating on interesting projects and learning from fellow developers!
+Always excited to connect, collaborate and build something meaningful!
+
+<a href="https://www.linkedin.com/in/siddhi-shetkar/">LinkedIn</a> •
+<a href="https://github.com/Siddhi-Shetkar">GitHub</a> •
+<a href="YOUR_LEETCODE_URL">LeetCode</a>
+
+</div>
