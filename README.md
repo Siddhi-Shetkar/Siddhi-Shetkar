@@ -130,6 +130,6 @@ An AI-powered solution focused on recurring payment consent and detecting consen
 Always excited to connect, collaborate and build something meaningful!
 
 <a href="https://www.linkedin.com/in/siddhi-shetkar/">LinkedIn</a> •
-<a href="https://github.com/Siddhi-Shetkar">GitHub</a> •
+<a href="https://github.com/Siddhi-Shetkar">GitHub</a> 
 
 </div>
