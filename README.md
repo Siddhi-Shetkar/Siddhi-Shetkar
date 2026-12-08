@@ -29,7 +29,6 @@ Passionate about software development, problem-solving, backend engineering and 
 
 - 🔭 Building full-stack and AI-powered applications.
 - 🌱 Currently exploring Generative AI, Agentic AI and LLMs.
-- 🧠 Solved 600+ DSA problems across LeetCode and GeeksforGeeks.
 - ☁️ Exploring Cloud Computing and Backend Development.
 - 🎯 Aspiring Software Engineer.
 
