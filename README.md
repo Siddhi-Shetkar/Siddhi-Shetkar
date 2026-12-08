@@ -58,15 +58,55 @@ Passionate about software development, problem-solving, backend engineering and 
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
+<h3 align="center">CampusConnect</h3>
+
+<p align="center">
+A platform that helps students connect with peers for DSA, projects, hackathons and campus activities.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+</p>
+
+<p align="center">
 <a href="https://github.com/Siddhi-Shetkar/CampusConnect">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Siddhi-Shetkar&repo=CampusConnect&theme=tokyonight&hide_border=true" />
+<b>View Repository →</b>
 </a>
+</p>
 
-</div>
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">DebitOrigin</h3>
+
+<p align="center">
+An AI-powered solution focused on recurring payment consent and detecting consent drift.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/Siddhi-Shetkar/DebitOrigin">
+<b>View Repository →</b>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
