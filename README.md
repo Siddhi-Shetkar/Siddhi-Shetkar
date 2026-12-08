@@ -62,7 +62,7 @@ Passionate about software development, problem-solving, backend engineering and 
 
 <div align="center">
 
-<a href="YOUR_CAMPUSCONNECT_REPO">
+<a href="https://github.com/Siddhi-Shetkar/CampusConnect">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Siddhi-Shetkar&repo=CampusConnect&theme=tokyonight&hide_border=true" />
 </a>
 
@@ -74,8 +74,8 @@ Passionate about software development, problem-solving, backend engineering and 
 
 - 🥈 Runner-up – JPMorgan Chase Code for Good 2026, Hyderabad.
 - 🏅 12th Rank – HackWeek 2026 Web Development Track (450+ participants).
-- 💡 Solved 600+ DSA problems across coding platforms.
-- 🎯 GFG Institute Leaderboard Rank 26 among 5,000+ students.
+- 💡 Solved 700+ DSA problems across coding platforms.
+- 🎯 GFG Institute Leaderboard Rank 23 among 5,000+ students.
 
 ---
 
